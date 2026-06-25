@@ -1,0 +1,82 @@
+# --- claude-project-starter-kit ---
+# This .gitignore is intentionally technology-agnostic. Uncomment or extend
+# the sections that match the stack you choose for your project.
+
+# Reference-only material from the original repository
+starter-previous-docs/
+
+# Claude Code local (per-developer) settings — keep shared config in settings.json
+.claude/settings.local.json
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Editors / IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.local
+secrets.*
+*.pem
+*.key
+credentials.json
+
+# Logs & temp
+*.log
+logs/
+tmp/
+temp/
+*.pid
+
+# Caches
+.cache/
+*.bak
+*.tmp
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Node / JavaScript ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.npm/
+
+# --- Build / dist artifacts ---
+dist/
+build/
+out/
+target/
+bin/
+obj/
+*.o
+*.class
